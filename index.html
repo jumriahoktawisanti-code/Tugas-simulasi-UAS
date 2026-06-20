@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Santi Paylater</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Selamat Datang Di Toko Santi Paylater</h1>
+        <p>Sistem Perhitungan Bonus Pembelian</p>
+    </header>
+
+    <!-- Navbar -->
+    <nav>
+        <ul>
+            <li><a href="#">Beranda</a></li>
+            <li><a href="#">Produk</a></li>
+            <li><a href="#">Transaksi</a></li>
+            <li><a href="#">Laporan</a></li>
+        </ul>
+    </nav>
+
+    <!-- Form -->
+    <div class="container">
+
+        <h2>Form Transaksi</h2>
+
+        <label>Nama Pelanggan</label>
+        <input type="text" id="namaPelanggan" placeholder="Masukkan nama pelanggan">
+
+        <label>Nama Produk</label>
+        <input type="text" id="namaProduk" placeholder="Masukkan nama produk">
+
+        <label>Harga Produk</label>
+        <input type="number" id="hargaProduk" placeholder="Masukkan harga produk">
+
+        <label>Jumlah Pembelian</label>
+        <input type="number" id="jumlahPembelian" placeholder="Masukkan jumlah pembelian">
+
+        <div class="button-group">
+            <button class="btn-hitung" onclick="hitung()">Hitung</button>
+            <button class="btn-reset" onclick="resetForm()">Reset</button>
+        </div>
+
+        <!-- Hasil -->
+        <div id="hasil" class="hasil">
+            <h3>Hasil Perhitungan</h3>
+
+            <table>
+                <tr>
+                    <th>Keterangan</th>
+                    <th>Nilai</th>
+                </tr>
+
+                <tr>
+                    <td>Nama Pelanggan</td>
+                    <td id="outNama"></td>
+                </tr>
+
+                <tr>
+                    <td>Nama Produk</td>
+                    <td id="outProduk"></td>
+                </tr>
+
+                <tr>
+                    <td>Total Belanja</td>
+                    <td id="outBelanja"></td>
+                </tr>
+
+                <tr>
+                    <td>Potongan</td>
+                    <td id="outPotongan"></td>
+                </tr>
+
+                <tr>
+                    <td>Total Bayar</td>
+                    <td id="outBayar"></td>
+                </tr>
+
+            </table>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
